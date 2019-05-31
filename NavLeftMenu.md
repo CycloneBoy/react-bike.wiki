@@ -1,5 +1,6 @@
 
 # 左侧菜单栏生成
+> 
 ## 定义菜单结构：
 ```json
 const menuList = [
@@ -119,4 +120,4 @@ render() {
 ```
 
 ## 生成的菜单
-
+![后台左侧菜单](https://github.com/CycloneBoy/react-bike/blob/master/public/wiki/menu-config-2019-06-01_014706.png)
