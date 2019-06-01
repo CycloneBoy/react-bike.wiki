@@ -1,5 +1,8 @@
+[TOC]
+
+
 **Welcome to the react-bike wiki!**
-[DOC]
+
 
 # 基于react 的共享单车后台管理系统
 
